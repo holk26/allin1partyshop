@@ -186,7 +186,7 @@ export default function AdminApp() {
 
       <div className="flex w-full flex-1 items-start">
         {/* Sidebar */}
-        <aside className="sticky top-[65px] hidden w-60 shrink-0 flex-col self-stretch border-r border-slate-200 bg-white px-3 py-4 lg:flex">
+        <aside className="sticky top-[65px] hidden h-[calc(100dvh-65px)] w-60 shrink-0 flex-col overflow-y-auto border-r border-slate-200 bg-white px-3 py-4 lg:flex">
           <nav className="space-y-1" aria-label="Sections">
             {NAV.map((n) => (
               <button
